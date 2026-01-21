@@ -1,0 +1,7 @@
+{
+  "name": "Financial Advisor Call",
+  "description": "Simulates a WhatsApp call with a financial advisor using voice synthesis and analysis.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
